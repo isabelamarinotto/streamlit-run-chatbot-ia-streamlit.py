@@ -1,0 +1,33 @@
+/auxiliar.py
+/main.py
+
+# Variáveis de ambiente (NUNCA subir para o GitHub)
+.env
+
+# Arquivos de ambiente virtual
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos temporários
+*.log
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos .env
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
