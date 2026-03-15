@@ -2,7 +2,7 @@
 
 Este projeto consiste na criação de um **chatbot com Inteligência Artificial** utilizando **Python**, **Streamlit** e a **API da OpenAI**.
 
-O objetivo do projeto é permitir que o usuário envie mensagens em uma interface de chat e receba respostas geradas por um modelo de IA.
+O objetivo do projeto é permitir que o usuário envie dúvidas sobre excel em uma interface de chat e receba respostas geradas por um modelo de IA.
 
 A aplicação funciona como um pequeno sistema web onde o usuário pode conversar com uma IA diretamente pelo navegador.
 
